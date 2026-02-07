@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spotify Downloader</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="login-container">
+        <div class="profile-icon"><i class="fa-brands fa-spotify"></i></div>
+        <h2>Spotify Downloader</h2>
+        <div id="errorMsg"></div>
+        
+        <div class="input-group">
+            <i class="fa-solid fa-link input-icon"></i>
+            <input type="text" id="spotifyUrl" placeholder="Paste Spotify Song Link Here">
+        </div>
+        
+        <button id="fetchBtn">FETCH SONG</button>
+
+        <div id="songPreview" style="display: none; margin-top: 20px;">
+            <img id="albumArt" src="" alt="Album Art" style="width: 100px; border-radius: 10px;">
+            <p id="songTitle" style="color: white; font-weight: bold; margin-top: 10px;"></p>
+            <a id="downloadLink" href="#" target="_blank">
+                <button style="background: #1DB954; margin-top: 10px;">DOWNLOAD MP3</button>
+            </a>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,51 @@
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Poppins', sans-serif; }
+
+body {
+    height: 100vh;
+    background: linear-gradient(135deg, #1db954, #191414, #121212);
+    background-size: 400% 400%;
+    animation: gradientMove 10s ease infinite;
+    display: flex; justify-content: center; align-items: center;
+}
+
+.login-container {
+    width: 400px;
+    padding: 50px 30px;
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(20px);
+    border-radius: 25px;
+    text-align: center;
+    border: 1px solid rgba(255,255,255,0.2);
+    position: relative;
+}
+
+.profile-icon {
+    position: absolute; top: -45px; left: 50%; transform: translateX(-50%);
+    width: 90px; height: 90px; background: #1DB954;
+    border-radius: 50%; display: flex; justify-content: center; align-items: center;
+    color: white; font-size: 40px; box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+}
+
+.input-group { position: relative; margin: 25px 0; }
+.input-icon { position: absolute; left: 15px; top: 50%; transform: translateY(-50%); color: white; }
+input {
+    width: 100%; padding: 12px 12px 12px 45px;
+    background: rgba(0,0,0,0.5); border: none; border-radius: 8px;
+    color: white; outline: none;
+}
+
+button {
+    width: 100%; padding: 12px; border-radius: 25px; border: none;
+    background: #1DB954; color: white; font-weight: bold; cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover { transform: scale(1.05); background: #1ed760; }
+
+#errorMsg { color: #ff4e50; font-size: 14px; margin-bottom: 10px; }
+
+@keyframes gradientMove {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
